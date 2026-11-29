@@ -64,7 +64,8 @@ def main():
         }
     }
 
-    get_file(**downloads['eric_corrected_sorted'])
+    for key in downloads:
+        get_file(**downloads[key])
     
     
 if __name__ == "__main__":
