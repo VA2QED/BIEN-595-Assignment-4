@@ -28,4 +28,4 @@ pd.DataFrame(rows, columns=['acc', 'start', 'end']).to_csv('disorder.tsv', sep='
 print(f'{len(rows)} disordered regions in {len(accs & seqs.keys())} proteins '
       f'({len(accs - seqs.keys())} accessions not in FASTA)')
 
-# verify instances
+
