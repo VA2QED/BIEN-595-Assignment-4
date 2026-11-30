@@ -25,16 +25,16 @@ def parse(entries):
     rows, bad = [], 0
     for entry in entries:
         seq = entry["sequence"]
-        for f in entry["features"]:
-            af = next((p["frequency"] for p in f.get("populationFrequencies", [])
+        for feature in entry["features"]:
+            allele_frequency = next((p["frequency"] for p in feature.get("populationFrequencies", [])
                        if p.get("source", "").startswith("gnomAD v4")), None)
-            if af is None:
+            if allele_frequency is None:
                 continue
-            pos = int(f["begin"])
-            if pos > len(seq) or seq[pos - 1] != f.get("wildType"):
+            pos = int(feature["begin"])
+            if pos > len(seq) or seq[pos - 1] != feature.get("wildType"):
                 bad += 1  # mapped from a non-canonical transcript
                 continue
-            rows.append((entry["accession"], pos, f["wildType"], f["mutatedType"], af))
+            rows.append((entry["accession"], pos, feature["wildType"], feature["mutatedType"], allele_frequency))
     return rows, bad
 
 
