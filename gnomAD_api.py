@@ -1,3 +1,6 @@
+# Reads "elm_corrected_sorted_filtered.tsv" and fetches missense variants from gnomAD API
+# Writes to "gnomad_missense.tsv"
+
 import time
 import requests
 import pandas as pd

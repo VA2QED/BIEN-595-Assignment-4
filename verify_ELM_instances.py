@@ -1,3 +1,5 @@
+# Reads 'elm_corrected_sorted.tsv'  and verifies ELM instances against sequences and disorder regions 
+# Writes to 'elm_corrected_sorted_filtered.tsv'
 import re
 import numpy as np
 import pandas as pd

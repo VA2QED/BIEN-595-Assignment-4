@@ -1,5 +1,5 @@
-"""Predict disordered regions (metapredict, CPU) for every protein with an ELM instance.
-Output: disorder.tsv with one row per disordered region (1-based, inclusive)."""
+# Reads 'elm_corrected_sorted.tsv' and 'uniprot_sequences.fasta' to predict disordered regions with metapredict
+# Writes to 'disorder.tsv'
 import pandas as pd
 import metapredict as meta
 import re
