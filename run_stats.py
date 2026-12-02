@@ -12,8 +12,6 @@ def main():
     per_window_variants = gnomad_missense[['UniProtID', 'position', 'allele_frequency']].copy()
 
     per_window_variants['log_allele_frequency'] = np.log10(per_window_variants['allele_frequency'])
-
-    per_window_variants['bins'] = pd.cut(per_window_variants['allele_frequency'], [0, 1e-5, 1e-4, 1e-3, np.inf], labels=['0_to_1e-5', '1e-5_to_1e-4', '1e-4_to_1e-3', 'gt1e-3'])
     
     pairs = windows[['UniProtID', 'Start', 'End']].rename_axis('window_id').reset_index().merge(
         per_window_variants,
@@ -27,11 +25,10 @@ def main():
         per_window.size().rename('variants'),
         per_window['position'].nunique().rename('sites'),
         per_window['log_allele_frequency'].sum().rename('sumlog'),
-        pd.get_dummies(pairs['bins']).groupby(pairs['window_id']).sum(),
     ], axis=1)
     windows = windows.join(counts.reindex(windows.index, fill_value=0))
 
-    # UniProtID	instance_id	ELMIdentifier	ELMType	disordered	disorder_frac	n_decoys	Start	End	is_motif	length	variants	sites	sumlog	0_to_1e-5	1e-5_to_1e-4	1e-4_to_1e-3	gt1e-3
+    # UniProtID	instance_id	ELMIdentifier	ELMType	disordered	disorder_frac	n_decoys	Start	End	is_motif	length	variants	sites	sumlog
     
     motifs, decoys = windows[windows['is_motif']], windows[~windows['is_motif']]
     
@@ -76,7 +73,6 @@ def main():
     is_motif_variant = windows.loc[pairs['window_id'], 'is_motif'].to_numpy()
     log_af = pairs['log_allele_frequency'].to_numpy()
     print('Mann-Whitney:', stats.mannwhitneyu(log_af[is_motif_variant], log_af[~is_motif_variant], alternative='less'))
-    af_bins = ['0_to_1e-5', '1e-5_to_1e-4', '1e-4_to_1e-3', 'gt1e-3']
 
 if __name__ == "__main__":
     main()
