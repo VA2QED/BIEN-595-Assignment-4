@@ -19,9 +19,9 @@ O76024	WFS1	MOD_N-GLC_1	499	504	.(N)[^P][ST]..	LNVSVP	1925	500	N	K	GWAS	GWAS	rs1
 O76024	WFS1	MOD_N-GLC_1	499	504	.(N)[^P][ST]..	LNVSVP	1925	500	N	K	GWAS	GWAS	rs1801214	Type 1 diabetes (PheCode 250.1)	2e-14	True	True
 O76024	WFS1	MOD_N-GLC_1	499	504	.(N)[^P][ST]..	LNVSVP	1925	504	P	L	humsavar	LP/P	rs28937892	Wolfram syndrome 1 (WFS1) [MIM:222300]		False	True
 O76039	CDKL5	MOD_DYRK1A_RPxSP_1	717	721	R[PSVA].([ST])P	RVPSP	1819	718	V	M	humsavar	LP/P	rs267608653	Developmental and epileptic encephalopathy 2 (DEE2) [MIM:300672]		True	True
-O95863	SNAI1	MOD_GSK3_1	93	100	...([ST])...[ST]	DEDSGKGS	1839	93	D	E	GWAS	GWAS	rs4647959	Height	8e-33	False	True
-O95863	SNAI1	MOD_GSK3_1	93	100	...([ST])...[ST]	DEDSGKGS	1839	93	D	E	GWAS	GWAS	rs4647959	Height (baseline)	1e-27	False	True
-O95863	SNAI1	MOD_GSK3_1	93	100	...([ST])...[ST]	DEDSGKGS	1839	93	D	E	GWAS	GWAS	rs4647959	Physical function (baseline)	5e-19	False	True
+O95863	SNAI1	MOD_GSK3_1	93	100	...([ST])...[ST]	DEDSGKGS	1839	93	D	E	GWAS	GWAS	rs4647959	Height	8e-33	False	False
+O95863	SNAI1	MOD_GSK3_1	93	100	...([ST])...[ST]	DEDSGKGS	1839	93	D	E	GWAS	GWAS	rs4647959	Height (baseline)	1e-27	False	False
+O95863	SNAI1	MOD_GSK3_1	93	100	...([ST])...[ST]	DEDSGKGS	1839	93	D	E	GWAS	GWAS	rs4647959	Physical function (baseline)	5e-19	False	False
 P00740	F9	MOD_OGLYCOS	97	102	C.(S).PC	CESNPC	1992	97	C	S	humsavar	LP/P	-	Hemophilia B (HEMB) [MIM:306900]		True	True
 P00740	F9	MOD_OGLYCOS	97	102	C.(S).PC	CESNPC	1992	101	P	R	humsavar	LP/P	-	Hemophilia B (HEMB) [MIM:306900]		True	True
 P00740	F9	MOD_OGLYCOS	97	102	C.(S).PC	CESNPC	1992	102	C	R	humsavar	LP/P	rs1603264719	Hemophilia B (HEMB) [MIM:306900]		True	True
@@ -42,19 +42,19 @@ P01266	TG	MOD_N-GLC_1	75	80	.(N)[^P][ST]..	ANGSEV	1943	77	G	S	GWAS	GWAS	rs142698
 P02452	COL1A1	LIG_Integrin_collagen_1	680	685	G[FLMR](P)GE[RKNA]	GFPGER	961	683	G	S	humsavar	LP/P	rs72651636	Osteogenesis imperfecta 4 (OI4) [MIM:166220]		True	True
 P02786	TFRC	TRG_ENDOCYTIC_2	20	23	Y..[LMVIF]	YTRF	2239	20	Y	H	humsavar	LP/P	rs863225436	Immunodeficiency 46 (IMD46) [MIM:616740]		True	True
 P04049	RAF1	LIG_14-3-3_CanoR_1	254	263	R[^DE]{0,2}[^DEPG]([ST])(([FWYLMV].)|([^PRIKGN]P)|([^PRIKGN].{2,4}[VILMFWYP]))	RQRSTSTPNV	533	256	R	S	humsavar	LP/P	rs397516826	Noonan syndrome 5 (NS5) [MIM:611553]		False	False
-P04049	RAF1	MOD_PKB_1	254	262	R.R..([ST])[^P]..	RQRSTSTPN	2057	256	R	S	humsavar	LP/P	rs397516826	Noonan syndrome 5 (NS5) [MIM:611553]		True	True
+P04049	RAF1	MOD_PKB_1	254	262	R.R..([ST])[^P]..	RQRSTSTPN	2057	256	R	S	humsavar	LP/P	rs397516826	Noonan syndrome 5 (NS5) [MIM:611553]		True	False
 P04049	RAF1	LIG_14-3-3_CanoR_1	254	263	R[^DE]{0,2}[^DEPG]([ST])(([FWYLMV].)|([^PRIKGN]P)|([^PRIKGN].{2,4}[VILMFWYP]))	RQRSTSTPNV	533	257	S	L	humsavar	LP/P	rs80338796	LEOPARD syndrome 2 (LPRD2) [MIM:611554]		False	False
-P04049	RAF1	MOD_PKB_1	254	262	R.R..([ST])[^P]..	RQRSTSTPN	2057	257	S	L	humsavar	LP/P	rs80338796	LEOPARD syndrome 2 (LPRD2) [MIM:611554]		False	True
+P04049	RAF1	MOD_PKB_1	254	262	R.R..([ST])[^P]..	RQRSTSTPN	2057	257	S	L	humsavar	LP/P	rs80338796	LEOPARD syndrome 2 (LPRD2) [MIM:611554]		False	False
 P04049	RAF1	LIG_14-3-3_CanoR_1	254	263	R[^DE]{0,2}[^DEPG]([ST])(([FWYLMV].)|([^PRIKGN]P)|([^PRIKGN].{2,4}[VILMFWYP]))	RQRSTSTPNV	533	259	S	F	humsavar	LP/P	rs397516827	Noonan syndrome 5 (NS5) [MIM:611553]		False	False
-P04049	RAF1	MOD_PKB_1	254	262	R.R..([ST])[^P]..	RQRSTSTPN	2057	259	S	F	humsavar	LP/P	rs397516827	Noonan syndrome 5 (NS5) [MIM:611553]		True	True
+P04049	RAF1	MOD_PKB_1	254	262	R.R..([ST])[^P]..	RQRSTSTPN	2057	259	S	F	humsavar	LP/P	rs397516827	Noonan syndrome 5 (NS5) [MIM:611553]		True	False
 P04049	RAF1	LIG_14-3-3_CanoR_1	254	263	R[^DE]{0,2}[^DEPG]([ST])(([FWYLMV].)|([^PRIKGN]P)|([^PRIKGN].{2,4}[VILMFWYP]))	RQRSTSTPNV	533	260	T	R	humsavar	LP/P	-	Noonan syndrome 5 (NS5) [MIM:611553]		False	False
-P04049	RAF1	MOD_PKB_1	254	262	R.R..([ST])[^P]..	RQRSTSTPN	2057	260	T	R	humsavar	LP/P	-	Noonan syndrome 5 (NS5) [MIM:611553]		False	True
+P04049	RAF1	MOD_PKB_1	254	262	R.R..([ST])[^P]..	RQRSTSTPN	2057	260	T	R	humsavar	LP/P	-	Noonan syndrome 5 (NS5) [MIM:611553]		False	False
 P04049	RAF1	LIG_14-3-3_CanoR_1	254	263	R[^DE]{0,2}[^DEPG]([ST])(([FWYLMV].)|([^PRIKGN]P)|([^PRIKGN].{2,4}[VILMFWYP]))	RQRSTSTPNV	533	261	P	A	humsavar	LP/P	rs121434594	Noonan syndrome 5 (NS5) [MIM:611553]		False	False
 P04049	RAF1	LIG_14-3-3_CanoR_1	254	263	R[^DE]{0,2}[^DEPG]([ST])(([FWYLMV].)|([^PRIKGN]P)|([^PRIKGN].{2,4}[VILMFWYP]))	RQRSTSTPNV	533	261	P	L	humsavar	LP/P	rs397516828	Noonan syndrome 5 (NS5) [MIM:611553]		False	False
 P04049	RAF1	LIG_14-3-3_CanoR_1	254	263	R[^DE]{0,2}[^DEPG]([ST])(([FWYLMV].)|([^PRIKGN]P)|([^PRIKGN].{2,4}[VILMFWYP]))	RQRSTSTPNV	533	261	P	S	humsavar	LP/P	rs121434594	Noonan syndrome 5 (NS5) [MIM:611553]		False	False
-P04049	RAF1	MOD_PKB_1	254	262	R.R..([ST])[^P]..	RQRSTSTPN	2057	261	P	A	humsavar	LP/P	rs121434594	Noonan syndrome 5 (NS5) [MIM:611553]		False	True
-P04049	RAF1	MOD_PKB_1	254	262	R.R..([ST])[^P]..	RQRSTSTPN	2057	261	P	L	humsavar	LP/P	rs397516828	Noonan syndrome 5 (NS5) [MIM:611553]		False	True
-P04049	RAF1	MOD_PKB_1	254	262	R.R..([ST])[^P]..	RQRSTSTPN	2057	261	P	S	humsavar	LP/P	rs121434594	Noonan syndrome 5 (NS5) [MIM:611553]		False	True
+P04049	RAF1	MOD_PKB_1	254	262	R.R..([ST])[^P]..	RQRSTSTPN	2057	261	P	A	humsavar	LP/P	rs121434594	Noonan syndrome 5 (NS5) [MIM:611553]		False	False
+P04049	RAF1	MOD_PKB_1	254	262	R.R..([ST])[^P]..	RQRSTSTPN	2057	261	P	L	humsavar	LP/P	rs397516828	Noonan syndrome 5 (NS5) [MIM:611553]		False	False
+P04049	RAF1	MOD_PKB_1	254	262	R.R..([ST])[^P]..	RQRSTSTPN	2057	261	P	S	humsavar	LP/P	rs121434594	Noonan syndrome 5 (NS5) [MIM:611553]		False	False
 P04049	RAF1	LIG_14-3-3_CanoR_1	254	263	R[^DE]{0,2}[^DEPG]([ST])(([FWYLMV].)|([^PRIKGN]P)|([^PRIKGN].{2,4}[VILMFWYP]))	RQRSTSTPNV	533	263	V	A	humsavar	LP/P	rs397516830	Noonan syndrome 5 (NS5) [MIM:611553]		False	False
 P04070	PROC	LIG_Integrin_RGDSP_6	220	224	RGDSP{0,1}	RGDSP	943	220	R	W	humsavar	LP/P	rs121918152	Thrombophilia due to protein C deficiency, autosomal dominant (THPH3) [MIM:176860]		True	True
 P04070	PROC	LIG_Integrin_RGDSP_6	220	224	RGDSP{0,1}	RGDSP	943	220	R	Q	humsavar	LP/P	rs121918153	Thrombophilia due to protein C deficiency, autosomal dominant (THPH3) [MIM:176860]		True	True
@@ -112,7 +112,7 @@ P35222	CTNNB1	DEG_SCF_TRCP1_1	32	37	D(S)G.{2,3}([ST])	DSGIHS	145	34	G	E	humsavar
 P35222	CTNNB1	DEG_SCF_TRCP1_1	32	37	D(S)G.{2,3}([ST])	DSGIHS	145	37	S	A	humsavar	LP/P	rs121913228	Medulloblastoma (MDB) [MIM:155255]		True	False
 P35222	CTNNB1	DEG_SCF_TRCP1_1	32	37	D(S)G.{2,3}([ST])	DSGIHS	145	37	S	C	humsavar	LP/P	rs121913403	Ovarian cancer (OC) [MIM:167000]		True	False
 P35222	CTNNB1	DEG_SCF_TRCP1_1	32	37	D(S)G.{2,3}([ST])	DSGIHS	145	37	S	F	humsavar	LP/P	rs121913403	Pilomatrixoma (PTR) [MIM:132600]		True	False
-P37231	PPARG	DOC_WW_Pin1_4	109	114	...([ST])P.	EPASPP	460	113	P	Q	humsavar	LP/P	rs1800571	Obesity (OBESITY) [MIM:601665]		True	False
+P37231	PPARG	DOC_WW_Pin1_4	109	114	...([ST])P.	EPASPP	460	113	P	Q	humsavar	LP/P	rs1800571	Obesity (OBESITY) [MIM:601665]		True	True
 P41180	CASR	MOD_N-GLC_1	129	134	.(N)[^P][ST]..	CNCSEH	1859	129	C	R	humsavar	LP/P	-	Hypocalcemia, autosomal dominant 1 (HYPOC1) [MIM:601198]		False	True
 P41180	CASR	MOD_N-GLC_1	129	134	.(N)[^P][ST]..	CNCSEH	1859	131	C	W	humsavar	LP/P	rs121909267	Hypocalcemia, autosomal dominant 1 (HYPOC1) [MIM:601198]		False	True
 P41180	CASR	MOD_N-GLC_1	540	545	.(N)[^P][ST]..	SNCSRD	1930	544	R	L	GWAS	GWAS	rs115230894	Serum phosphate levels	4e-14	False	True
@@ -122,11 +122,11 @@ P43630	KIR3DL2	LIG_TYR_ITIM	396	401	[ILV].(Y)..[ILV]	VTYAQL	1587	397	T	M	GWAS	GW
 P43630	KIR3DL2	LIG_TYR_ITIM	396	401	[ILV].(Y)..[ILV]	VTYAQL	1587	397	T	R	GWAS	GWAS	rs3745902	Killer cell immunoglobulin-like receptor 2DL5A protein levels(SomaScan ID:8000-17)	2e-22	False	True
 P48048	KCNJ1	MOD_PKA_2	216	222	.R.([ST])[^P]..	LRKSLLI	2039	219	S	R	humsavar	LP/P	rs104894245	Bartter syndrome 2, antenatal (BARTS2) [MIM:241200]		True	True
 P48048	KCNJ1	MOD_PKA_2	310	316	.R.([ST])[^P]..	VRTSYVP	2043	315	V	G	humsavar	LP/P	rs753949204	Bartter syndrome 2, antenatal (BARTS2) [MIM:241200]		False	True
-P49918	CDKN1C	DEG_CRL4_CDT2_1	270	282	[NQ]{0,1}..[ILMV][ST][DEN][FY][FY].{2,3}[KR]{2,3}[^DE]	PLISDFFAKRKRS	80	274	D	N	humsavar	LP/P	rs387907225	Intrauterine growth retardation, metaphyseal dysplasia, adrenal hypoplasia congenita, and genital anomalies (IMAGE) [MIM:614732]		False	False
-P49918	CDKN1C	DEG_CRL4_CDT2_1	270	282	[NQ]{0,1}..[ILMV][ST][DEN][FY][FY].{2,3}[KR]{2,3}[^DE]	PLISDFFAKRKRS	80	276	F	S	humsavar	LP/P	rs387907224	Intrauterine growth retardation, metaphyseal dysplasia, adrenal hypoplasia congenita, and genital anomalies (IMAGE) [MIM:614732]		True	False
-P49918	CDKN1C	DEG_CRL4_CDT2_1	270	282	[NQ]{0,1}..[ILMV][ST][DEN][FY][FY].{2,3}[KR]{2,3}[^DE]	PLISDFFAKRKRS	80	276	F	V	humsavar	LP/P	rs387907223	Intrauterine growth retardation, metaphyseal dysplasia, adrenal hypoplasia congenita, and genital anomalies (IMAGE) [MIM:614732]		True	False
-P49918	CDKN1C	DEG_CRL4_CDT2_1	270	282	[NQ]{0,1}..[ILMV][ST][DEN][FY][FY].{2,3}[KR]{2,3}[^DE]	PLISDFFAKRKRS	80	278	K	E	humsavar	LP/P	rs387907226	Intrauterine growth retardation, metaphyseal dysplasia, adrenal hypoplasia congenita, and genital anomalies (IMAGE) [MIM:614732]		False	False
-P49918	CDKN1C	DEG_CRL4_CDT2_1	270	282	[NQ]{0,1}..[ILMV][ST][DEN][FY][FY].{2,3}[KR]{2,3}[^DE]	PLISDFFAKRKRS	80	279	R	P	humsavar	LP/P	rs318240750	Intrauterine growth retardation, metaphyseal dysplasia, adrenal hypoplasia congenita, and genital anomalies (IMAGE) [MIM:614732]		False	False
+P49918	CDKN1C	DEG_CRL4_CDT2_1	270	282	[NQ]{0,1}..[ILMV][ST][DEN][FY][FY].{2,3}[KR]{2,3}[^DE]	PLISDFFAKRKRS	80	274	D	N	humsavar	LP/P	rs387907225	Intrauterine growth retardation, metaphyseal dysplasia, adrenal hypoplasia congenita, and genital anomalies (IMAGE) [MIM:614732]		False	True
+P49918	CDKN1C	DEG_CRL4_CDT2_1	270	282	[NQ]{0,1}..[ILMV][ST][DEN][FY][FY].{2,3}[KR]{2,3}[^DE]	PLISDFFAKRKRS	80	276	F	S	humsavar	LP/P	rs387907224	Intrauterine growth retardation, metaphyseal dysplasia, adrenal hypoplasia congenita, and genital anomalies (IMAGE) [MIM:614732]		True	True
+P49918	CDKN1C	DEG_CRL4_CDT2_1	270	282	[NQ]{0,1}..[ILMV][ST][DEN][FY][FY].{2,3}[KR]{2,3}[^DE]	PLISDFFAKRKRS	80	276	F	V	humsavar	LP/P	rs387907223	Intrauterine growth retardation, metaphyseal dysplasia, adrenal hypoplasia congenita, and genital anomalies (IMAGE) [MIM:614732]		True	True
+P49918	CDKN1C	DEG_CRL4_CDT2_1	270	282	[NQ]{0,1}..[ILMV][ST][DEN][FY][FY].{2,3}[KR]{2,3}[^DE]	PLISDFFAKRKRS	80	278	K	E	humsavar	LP/P	rs387907226	Intrauterine growth retardation, metaphyseal dysplasia, adrenal hypoplasia congenita, and genital anomalies (IMAGE) [MIM:614732]		False	True
+P49918	CDKN1C	DEG_CRL4_CDT2_1	270	282	[NQ]{0,1}..[ILMV][ST][DEN][FY][FY].{2,3}[KR]{2,3}[^DE]	PLISDFFAKRKRS	80	279	R	P	humsavar	LP/P	rs318240750	Intrauterine growth retardation, metaphyseal dysplasia, adrenal hypoplasia congenita, and genital anomalies (IMAGE) [MIM:614732]		False	True
 P50995	ANXA11	LIG_EF_ALG2_ABM_1	4	14	P[PG]{0,1}YP.{1,6}Y[QS]{0,1}P	PGYPPPPGGYP	799	8	P	L	GWAS	GWAS	rs147334030	Circulating ANXA11 levels	2e-18	False	True
 P51168	SCNN1B	LIG_WW_1	617	620	PP.Y	PPNY	1665	617	P	S	humsavar	LP/P	rs137852708	Liddle syndrome 1 (LIDLS1) [MIM:177200]		True	True
 P51168	SCNN1B	LIG_WW_1	617	620	PP.Y	PPNY	1665	618	P	R	humsavar	LP/P	rs137852705	Liddle syndrome 1 (LIDLS1) [MIM:177200]		True	True
@@ -217,7 +217,7 @@ Q13698	CACNA1S	LIG_CaM_IQ_9	1526	1542	[ACLIVTM][^P][^P][ILVMFCT]Q[^P][^P][^P][RK
 Q13698	CACNA1S	LIG_CaM_IQ_9	1526	1542	[ACLIVTM][^P][^P][ILVMFCT]Q[^P][^P][^P][RK][^P]{4,5}[RKQ][^P][^P]	TFLIQEHFRKFMKRQEE	716	1539	R	C	GWAS	GWAS	rs3850625	Glomerular filtration rate (creatinine)	2e-08	False	True
 Q14524	SCN5A	LIG_CaM_IQ_9	1902	1921	[ACLIVTM][^P][^P][ILVMFCT]Q[^P][^P][^P][RK][^P]{4,5}[RKQ][^P][^P]	EVSAMVIQRAFRRHLLQRSL	718	1904	S	L	humsavar	LP/P	rs150264233	Long QT syndrome 3 (LQT3) [MIM:603830]		False	True
 Q14524	SCN5A	LIG_CaM_IQ_9	1902	1921	[ACLIVTM][^P][^P][ILVMFCT]Q[^P][^P][^P][RK][^P]{4,5}[RKQ][^P][^P]	EVSAMVIQRAFRRHLLQRSL	718	1909	Q	R	humsavar	LP/P	rs199473326	Long QT syndrome 3 (LQT3) [MIM:603830]		True	True
-Q15051	IQCB1	LIG_CaM_IQ_9	391	407	[ACLIVTM][^P][^P][ILVMFCT]Q[^P][^P][^P][RK][^P]{4,5}[RKQ][^P][^P]	ALIIQKHWRGYRERKNF	724	393	I	N	GWAS	GWAS	rs1141528	Hemoglobin levels	8e-09	False	False
+Q15051	IQCB1	LIG_CaM_IQ_9	391	407	[ACLIVTM][^P][^P][ILVMFCT]Q[^P][^P][^P][RK][^P]{4,5}[RKQ][^P][^P]	ALIIQKHWRGYRERKNF	724	393	I	N	GWAS	GWAS	rs1141528	Hemoglobin levels	8e-09	False	True
 Q15583	TGIF1	LIG_CtBP_PxDLS_1	153	157	(P[LVIPME][DENS][LM][VASTRG])|(G[LVIPME][DENS][LM][VASTRG]((K)|(.[KR])))	PLDLS	757	157	S	C	humsavar	LP/P	rs121909066	Holoprosencephaly 4 (HPE4) [MIM:142946]		True	True
 Q16236	NFE2L2	DEG_Kelch_Keap1_1	77	82	[DNS].[DES][TNS]GE	DEETGE	113	79	E	K	humsavar	LP/P	rs1057519922	Immunodeficiency, developmental delay, and hypohomocysteinemia (IMDDHH) [MIM:617744]		True	True
 Q16236	NFE2L2	DEG_Kelch_Keap1_1	77	82	[DNS].[DES][TNS]GE	DEETGE	113	80	T	K	humsavar	LP/P	rs1553487947	Immunodeficiency, developmental delay, and hypohomocysteinemia (IMDDHH) [MIM:617744]		True	True
@@ -232,12 +232,12 @@ Q96J92	WNK4	DEG_Kelch_KLHL3_1	557	566	E.EE.E[AV]DQH	EPEEPEADQH	104	565	Q	E	humsa
 Q99741	CDC6	CLV_C14_Caspase3-7	439	443	[DSTE][^P][^DEWHFYC]D[GSAN]	SEVDG	23	441	V	F	GWAS	GWAS	rs13706	Body mass index	4e-08	True	True
 Q99741	CDC6	CLV_C14_Caspase3-7	439	443	[DSTE][^P][^DEWHFYC]D[GSAN]	SEVDG	23	441	V	I	GWAS	GWAS	rs13706	Body mass index	4e-08	False	True
 Q99741	CDC6	CLV_C14_Caspase3-7	439	443	[DSTE][^P][^DEWHFYC]D[GSAN]	SEVDG	23	441	V	L	GWAS	GWAS	rs13706	Body mass index	4e-08	False	True
-Q99814	EPAS1	DEG_ODPH_VHL_1	529	542	[IL]A(P).{6,8}[FLIVM].[FLIVM]	LAPYIPMDGEDFQL	124	534	P	L	humsavar	LP/P	-	Erythrocytosis, familial, 4 (ECYT4) [MIM:611783]		False	True
-Q99814	EPAS1	DEG_ODPH_VHL_1	529	542	[IL]A(P).{6,8}[FLIVM].[FLIVM]	LAPYIPMDGEDFQL	124	535	M	T	humsavar	LP/P	rs2103672173	Erythrocytosis, familial, 4 (ECYT4) [MIM:611783]		False	True
-Q99814	EPAS1	DEG_ODPH_VHL_1	529	542	[IL]A(P).{6,8}[FLIVM].[FLIVM]	LAPYIPMDGEDFQL	124	535	M	V	humsavar	LP/P	rs137853037	Erythrocytosis, familial, 4 (ECYT4) [MIM:611783]		False	True
-Q99814	EPAS1	DEG_ODPH_VHL_1	529	542	[IL]A(P).{6,8}[FLIVM].[FLIVM]	LAPYIPMDGEDFQL	124	537	G	W	humsavar	LP/P	rs137853036	Erythrocytosis, familial, 4 (ECYT4) [MIM:611783]		False	True
-Q99814	EPAS1	DEG_ODPH_VHL_1	529	542	[IL]A(P).{6,8}[FLIVM].[FLIVM]	LAPYIPMDGEDFQL	124	537	G	R	humsavar	LP/P	rs137853036	Erythrocytosis, familial, 4 (ECYT4) [MIM:611783]		False	True
-Q99814	EPAS1	DEG_ODPH_VHL_1	529	542	[IL]A(P).{6,8}[FLIVM].[FLIVM]	LAPYIPMDGEDFQL	124	540	F	L	humsavar	LP/P	-	Erythrocytosis, familial, 4 (ECYT4) [MIM:611783]		False	True
+Q99814	EPAS1	DEG_ODPH_VHL_1	529	542	[IL]A(P).{6,8}[FLIVM].[FLIVM]	LAPYIPMDGEDFQL	124	534	P	L	humsavar	LP/P	-	Erythrocytosis, familial, 4 (ECYT4) [MIM:611783]		False	False
+Q99814	EPAS1	DEG_ODPH_VHL_1	529	542	[IL]A(P).{6,8}[FLIVM].[FLIVM]	LAPYIPMDGEDFQL	124	535	M	T	humsavar	LP/P	rs2103672173	Erythrocytosis, familial, 4 (ECYT4) [MIM:611783]		False	False
+Q99814	EPAS1	DEG_ODPH_VHL_1	529	542	[IL]A(P).{6,8}[FLIVM].[FLIVM]	LAPYIPMDGEDFQL	124	535	M	V	humsavar	LP/P	rs137853037	Erythrocytosis, familial, 4 (ECYT4) [MIM:611783]		False	False
+Q99814	EPAS1	DEG_ODPH_VHL_1	529	542	[IL]A(P).{6,8}[FLIVM].[FLIVM]	LAPYIPMDGEDFQL	124	537	G	W	humsavar	LP/P	rs137853036	Erythrocytosis, familial, 4 (ECYT4) [MIM:611783]		False	False
+Q99814	EPAS1	DEG_ODPH_VHL_1	529	542	[IL]A(P).{6,8}[FLIVM].[FLIVM]	LAPYIPMDGEDFQL	124	537	G	R	humsavar	LP/P	rs137853036	Erythrocytosis, familial, 4 (ECYT4) [MIM:611783]		False	False
+Q99814	EPAS1	DEG_ODPH_VHL_1	529	542	[IL]A(P).{6,8}[FLIVM].[FLIVM]	LAPYIPMDGEDFQL	124	540	F	L	humsavar	LP/P	-	Erythrocytosis, familial, 4 (ECYT4) [MIM:611783]		False	False
 Q9BRQ8	AIFM2	MOD_NMyristoyl	1	7	^M{0,1}(G)[^EDRKHPFYW]..[STAGCN][^P]	MGSQVSV	1982	2	G	E	GWAS	GWAS	rs41277978	HDL cholesterol levels	6e-12	True	True
 Q9BRQ8	AIFM2	MOD_NMyristoyl	1	7	^M{0,1}(G)[^EDRKHPFYW]..[STAGCN][^P]	MGSQVSV	1982	2	G	E	GWAS	GWAS	rs41277978	BMI-adjusted waist-hip ratio	4e-11	True	True
 Q9BRQ8	AIFM2	MOD_NMyristoyl	1	7	^M{0,1}(G)[^EDRKHPFYW]..[STAGCN][^P]	MGSQVSV	1982	2	G	E	GWAS	GWAS	rs41277978	Waist-to-hip ratio adjusted for BMI	1e-10	True	True
@@ -248,7 +248,7 @@ Q9BRQ8	AIFM2	MOD_NMyristoyl	1	7	^M{0,1}(G)[^EDRKHPFYW]..[STAGCN][^P]	MGSQVSV	198
 Q9BRQ8	AIFM2	MOD_NMyristoyl	1	7	^M{0,1}(G)[^EDRKHPFYW]..[STAGCN][^P]	MGSQVSV	1982	2	G	V	GWAS	GWAS	rs41277978	Waist-to-hip ratio adjusted for BMI	1e-10	True	True
 Q9BRQ8	AIFM2	MOD_NMyristoyl	1	7	^M{0,1}(G)[^EDRKHPFYW]..[STAGCN][^P]	MGSQVSV	1982	2	G	V	GWAS	GWAS	rs41277978	Waist-hip ratio	4e-10	True	True
 Q9BRQ8	AIFM2	MOD_NMyristoyl	1	7	^M{0,1}(G)[^EDRKHPFYW]..[STAGCN][^P]	MGSQVSV	1982	2	G	V	GWAS	GWAS	rs41277978	Triglyceride levels	1e-08	True	True
-Q9GZX7	AICDA	MOD_PKA_1	24	30	[RK][RK].([ST])[^P]..	RRETYLC	2024	24	R	W	humsavar	LP/P	rs104894324	Immunodeficiency with hyper-IgM 2 (HIGM2) [MIM:605258]		True	True
+Q9GZX7	AICDA	MOD_PKA_1	24	30	[RK][RK].([ST])[^P]..	RRETYLC	2024	24	R	W	humsavar	LP/P	rs104894324	Immunodeficiency with hyper-IgM 2 (HIGM2) [MIM:605258]		True	False
 Q9NVV9	THAP1	LIG_HCF-1_HBM_1	134	137	[DE]H.Y	DHNY	898	136	N	K	humsavar	LP/P	-	Dystonia 6, torsion (DYT6) [MIM:602629]		False	True
 Q9NVV9	THAP1	LIG_HCF-1_HBM_1	134	137	[DE]H.Y	DHNY	898	136	N	S	humsavar	LP/P	rs769988455	Dystonia 6, torsion (DYT6) [MIM:602629]		False	True
 Q9NVV9	THAP1	LIG_HCF-1_HBM_1	134	137	[DE]H.Y	DHNY	898	137	Y	C	humsavar	LP/P	rs1802650621	Dystonia 6, torsion (DYT6) [MIM:602629]		True	True
