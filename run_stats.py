@@ -11,15 +11,19 @@ def main():
     gnomad_missense = pd.read_csv('gnomad_missense.tsv', sep='\t')
     per_window_variants = gnomad_missense[['UniProtID', 'position', 'allele_frequency']].copy()
 
+    # log-transform allele frequencies for later analysis
     per_window_variants['log_allele_frequency'] = np.log10(per_window_variants['allele_frequency'])
     
+    # match variants to windows by UniProtID and start, end positions
     pairs = windows[['UniProtID', 'Start', 'End']].rename_axis('window_id').reset_index().merge(
         per_window_variants,
         on='UniProtID',
         how='inner'
     )
+    # filter pairs to only those where the variant position falls within the window's start and end positions
     pairs = pairs[pairs['position'].between(pairs['Start'], pairs['End'])]
 
+    # group variants by window for later aggregation
     per_window = pairs.groupby('window_id')
     counts = pd.concat([
         per_window.size().rename('variants'),
@@ -30,6 +34,7 @@ def main():
 
     # UniProtID	instance_id	ELMIdentifier	ELMType	disordered	disorder_frac	n_decoys	Start	End	is_motif	length	variants	sites	sumlog
     
+    # 3 groups, all, disordered and ordered
     groups = {
         'All': windows,
         'Disordered': windows[windows['disordered']],
@@ -68,6 +73,7 @@ def run_tests(name, windows, pairs, rng):
         decoy_rate = decoy_variants.sum(axis) / decoy_length.sum(axis)
         return motif_rate / decoy_rate
 
+    # perform bootstrap to estimate confidence interval for the rate ratio
     confidence_interval = stats.bootstrap(
         data,
         statistic=rate_ratio,

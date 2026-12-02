@@ -52,18 +52,25 @@ def main():
         if accession not in sequences:
             print(f'{accession}: not in FASTA, skipped')
             continue
+        
+        # prepare sequence and masks for the current protein
         sequence, n = sequences[accession], len(sequences[accession])
         regions: pd.DataFrame = disorder_regions[disorder_regions['acc'] == accession]
         disordered = mask(n, zip(regions['start'] - 1, regions['end']))
-        blocked = mask(n, zip(group['Start'] - 1 - buffer, group['End'] + buffer))
-        used = np.zeros(n, dtype=bool)
+        blocked = mask(n, zip(group['Start'] - 1 - buffer, group['End'] + buffer)) # regions around SLiMs shouldn't be used for decoys
+        used = np.zeros(n, dtype=bool) # no repeat decoys in the same region
         
+        # iterate over instances for the current protein
         for i in rng.permutation(len(group)):
             inst = group.iloc[i]
             start, end = inst['Start'], inst['End']
             frac = disordered[start - 1:end].mean()
+            # determine if the instance is in a disordered region
             same_state = disordered if frac >= disorder_cutoff else ~disordered
+            # find all matches of the instance regex in the sequence
             hits = mask(n, (m.span(1) for m in re.finditer(f"(?=({inst['Regex']}))", sequence)))
+            # create criteria for all positions that match the instance regex, decoys for a SLiM should be
+            # same state, not blocked, not already used and not similar to the original motif
             decoy_criteria = same_state & ~blocked & ~used & ~hits
             decoys = pick_windows(decoy_criteria, used, end - start + 1, decoys_per_instance, rng)
 
