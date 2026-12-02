@@ -62,7 +62,7 @@ def in_windows(windows, variants):
     return pairs[pairs['position'].between(pairs['Start'], pairs['End'])]
 
 
-def compare(group_name, set_name, windows, column, rng):
+def compare(group_name, set_name, windows, column, rng, alternative='two-sided'):
     motifs, decoys = windows[windows['is_motif']], windows[~windows['is_motif']]
     n_motif, n_decoy = int(motifs[column].sum()), int(decoys[column].sum())
     result = {'group': group_name, 'variants': set_name, 'motifs': len(motifs),
@@ -72,8 +72,9 @@ def compare(group_name, set_name, windows, column, rng):
         return result
 
     # Exact version of the Poisson test, two-sided: disease variants are expected to be enriched, benign ones depleted
+    # (make_figures.py uses 'less' for gnomAD, as in run_stats.py)
     share = result['motif_residues'] / (result['motif_residues'] + result['decoy_residues'])
-    result['p_value'] = stats.binomtest(n_motif, n_motif + n_decoy, share).pvalue
+    result['p_value'] = stats.binomtest(n_motif, n_motif + n_decoy, share, alternative=alternative).pvalue
 
     # Rate ratio with a bootstrap over proteins, as in run_stats.py
     per_protein = windows.groupby(['UniProtID', 'is_motif'])[[column, 'length']].sum().unstack()
