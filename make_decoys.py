@@ -44,7 +44,7 @@ def main():
     # load disordered regions
     disorder_regions: pd.DataFrame = pd.read_csv('disorder.tsv', sep='\t', comment='#')
     
-    rng = np.random.default_rng()
+    rng = np.random.default_rng(0)
     
     
     rows = []

@@ -3,7 +3,7 @@ import pandas as pd
 from scipy import stats
 
 def main():
-    rng = np.random.default_rng()
+    rng = np.random.default_rng(0)
     # UniProtID	instance_id	ELMIdentifier	ELMType	disordered	disorder_frac	n_decoys	Start	End	is_motif
     windows = pd.read_csv('decoys.tsv', sep='\t')
     windows['length'] = windows['End'] - windows['Start'] + 1
