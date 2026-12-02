@@ -67,17 +67,21 @@ def main():
             decoy_criteria = same_state & ~blocked & ~used & ~hits
             decoys = pick_windows(decoy_criteria, used, end - start + 1, decoys_per_instance, rng)
 
-            info = dict(UniProtID=accession, instance_id=inst['instance_id'],
-                        ELMIdentifier=inst['ELMIdentifier'], ELMType=inst['ELMType'],
-                        disordered=frac >= disorder_cutoff, disorder_frac=frac,
-                        n_decoys=len(decoys))
+            info = {'UniProtID': accession, 
+                    'instance_id': inst['instance_id'],
+                    'ELMIdentifier': inst['ELMIdentifier'], 
+                    'ELMType': inst['ELMType'],
+                    'disordered': frac >= disorder_cutoff, 
+                    'disorder_frac': frac,
+                    'n_decoys': len(decoys)
+                    }
             rows.append({**info, 'Start': start, 'End': end, 'is_motif': True})
             rows += [{**info, 'Start': s, 'End': e, 'is_motif': False} for s, e in decoys]
     windows = pd.DataFrame(rows).sort_values(['UniProtID', 'instance_id', 'is_motif', 'Start'],
                                              ascending=[True, True, False, True])
     
     kept = windows[windows['n_decoys'] == decoys_per_instance]
-    kept.to_csv('decoys2.tsv', sep='\t', index=False)
+    kept.to_csv('decoys.tsv', sep='\t', index=False)
 
     n_motifs, n_kept = windows['is_motif'].sum(), kept['is_motif'].sum()
     print(f'instances kept: {n_kept} / {n_motifs} ({n_motifs - n_kept} had fewer than {decoys_per_instance} decoys)')
