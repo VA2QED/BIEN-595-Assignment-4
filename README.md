@@ -1,10 +1,10 @@
 <!-- @format -->
 
-# Subproject 7 of BIEN 595 Assignment 4
+# Subproject 7 of BIEN 595 Assignment 4 (Sophia and Ali)
 
 We are checking if disease associated SLiMs in the ELM database are depleted based on Eric Sun's [FiGs-MoD project on motif discovery](https://github.com/Eric3939/FiGS-MoD).
 
-The files we're using can be obtained from the `download.py` script.
+The files we're using can be obtained from the `download.py` script, but have been included in the repository (except for the large GWAS catalogue due to size) since there's a chance for the servers to be down.
 
 The assignment prompt is the following:
 
@@ -28,6 +28,7 @@ All the data needed is already in the repository, except the GWAS Catalog
 ```
 python pipeline.py
 ```
+
 
 Or only the analysis, using the committed `decoys.tsv`:
 
