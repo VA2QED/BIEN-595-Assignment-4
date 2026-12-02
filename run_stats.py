@@ -30,17 +30,29 @@ def main():
 
     # UniProtID	instance_id	ELMIdentifier	ELMType	disordered	disorder_frac	n_decoys	Start	End	is_motif	length	variants	sites	sumlog
     
+    groups = {
+        'All': windows,
+        'Disordered': windows[windows['disordered']],
+        'Ordered': windows[~windows['disordered']],
+    }
+    for name, group in groups.items():
+        run_tests(name, group, pairs[pairs['window_id'].isin(group.index)], rng)
+
+
+def run_tests(name, windows, pairs, rng):
     motifs, decoys = windows[windows['is_motif']], windows[~windows['is_motif']]
+    print(f"\n{name}: {len(motifs)} SLiMs")
     
     # Statistical test of if motifs have fewer variants than decoys per residue
     
-    p_motif_vs_decoy_variants = stats.poisson_means_test(
-        motifs['variants'].sum(), motifs['length'].sum(),
-        decoys['variants'].sum(), decoys['length'].sum(),
+    # Exact version of the Poisson test: is the motifs' share of variants smaller than their share of residues?
+    p_motif_vs_decoy_variants = stats.binomtest(
+        int(motifs['variants'].sum()), int(windows['variants'].sum()),
+        motifs['length'].sum() / windows['length'].sum(),
         alternative='less'
     )
     
-    print("P-value for motifs having fewer variants per residue than decoys by Poisson means test:", p_motif_vs_decoy_variants.pvalue)
+    print("P-value for motifs having fewer variants per residue than decoys by exact Poisson test:", p_motif_vs_decoy_variants.pvalue)
     
     # Bootstrap test for how less frequent variants are in motifs compared to decoys per residue
     per_protein = windows.groupby(['UniProtID', 'is_motif'])[['variants', 'length']].sum().unstack()
