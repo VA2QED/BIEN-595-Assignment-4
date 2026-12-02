@@ -146,8 +146,10 @@ def main():
     found = found.sort_values(['UniProtID', 'Start', 'position', 'source'])
     found.to_csv('disease_in_motifs.tsv', sep='\t', index=False)
 
+    # an rsID can have several alleles, so GWAS rows are counted by site
     for source, rows in found.groupby('source'):
-        print(f'{source}: {rows[["UniProtID", "position", "mutation"]].drop_duplicates().shape[0]} variants in '
+        print(f'{source}: {rows[["UniProtID", "position", "mutation"]].drop_duplicates().shape[0]} substitutions at '
+              f'{rows[["UniProtID", "position"]].drop_duplicates().shape[0]} residues in '
               f'{rows["instance_id"].nunique()} instances of {rows["UniProtID"].nunique()} proteins; '
               f'{rows["breaks_regex"].mean():.0%} of rows break the regex')
 
