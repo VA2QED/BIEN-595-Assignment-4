@@ -5,7 +5,7 @@ from scipy import stats
 def main():
     rng = np.random.default_rng()
     # UniProtID	instance_id	ELMIdentifier	ELMType	disordered	disorder_frac	n_decoys	Start	End	is_motif
-    windows = pd.read_csv('decoys2.tsv', sep='\t')
+    windows = pd.read_csv('decoys.tsv', sep='\t')
     windows['length'] = windows['End'] - windows['Start'] + 1
     # UniProtID       position        wildtype        mutation        allele_frequency
     gnomad_missense = pd.read_csv('gnomad_missense.tsv', sep='\t')
@@ -77,7 +77,6 @@ def main():
     log_af = pairs['log_allele_frequency'].to_numpy()
     print('Mann-Whitney:', stats.mannwhitneyu(log_af[is_motif_variant], log_af[~is_motif_variant], alternative='less'))
     af_bins = ['0_to_1e-5', '1e-5_to_1e-4', '1e-4_to_1e-3', 'gt1e-3']
-    print('Chi-square on AF bins:', stats.chi2_contingency(windows.groupby('is_motif')[af_bins].sum()).pvalue)
-    
+
 if __name__ == "__main__":
     main()
