@@ -42,9 +42,10 @@ Figures go to `figures/`.
 
 Rebuilding the variant files needs the network and is not part of `pipeline.py`.
 Newer downloads can change the results slightly.
+`python download.py` with no argument re-downloads every input file.
 
 ```
-python gnomAD_api.py      # gnomad_missense.tsv
-python download.py        # gwas_catalog.tsv (750 MB), and overwrites the fasta, humsavar and ELM instances
-python gwas_missense.py   # gwas_missense.tsv, gwas_genes.tsv
+python gnomAD_api.py              # gnomad_missense.tsv
+python download.py gwas_catalog   # gwas_catalog.tsv (750 MB)
+python gwas_missense.py           # gwas_missense.tsv, gwas_genes.tsv
 ```
